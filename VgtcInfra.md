@@ -22,7 +22,7 @@ We have several (mostly inactive) social media accounts. point-of-contact: Paul 
 
 vgtc.org is responsible for managing the infrastructure for other websites as well. Aside from email, most of our infrastructure is hosted on AWS. point-of-contact: Carlos Scheidegger
 
-### Domains:
+### Domains
 
 We own the domains for:
 
