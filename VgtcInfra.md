@@ -24,8 +24,13 @@ vgtc.org is responsible for managing the infrastructure for other websites as we
 
 ### Domains:
 
-We have the domains for:
+We own the domains for:
 
-* vissv.org
 * 3dui.org
+* ieeevis.com
+* ieeevis.net
 * ieeevis.org
+* vissv.org
+* visweek.org
+
+We use Route 53 (AWS's DNS service).
