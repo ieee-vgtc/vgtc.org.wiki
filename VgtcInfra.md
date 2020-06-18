@@ -1,0 +1,23 @@
+# VGTC Infrastructure
+
+## VGTC Specific
+
+### Email
+
+We have a number of mailing lists and groups. vgtc.org mailing lists and groups are hosted as a G Suite organization. point-of-contact: Carlos Scheidegger
+
+### Website
+
+Our web presence is now managed by IEEE CS directly in Wordpress: https://tc.computer.org/vgtc. point-of-contact: Paul Rosen.
+
+## Other organizations
+
+vgtc.org is responsible for managing the infrastructure for other websites as well. Aside from email, most of our infrastructure is hosted on AWS. point-of-contact: Carlos Scheidegger
+
+### Domains:
+
+We have the domains for:
+
+* vissv.org
+* 3dui.org
+* ieeevis.org
